@@ -82,6 +82,12 @@ Everything profiled for Agora Real Estate is published on APIs.io rather than in
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Agora Real Estate API Rules](https://apis.io/rules/agora-real-estate/agora-real-estate-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -122,18 +128,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 35.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 34.6** — thin · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
 | Contract quality | 1.7 |
-| Contract governance | 18.2 |
-| Operational transparency | 21.1 |
+| Contract governance | 31.8 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 30.4 |
-| Access clarity | 77.6 |
+| Access clarity | 72.3 |
 
-**Agent readiness 19.8** — agent-aware
+**Agent readiness 19.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -156,8 +162,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 31.3** — Payments
+**Regulatory alignment 25.9** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/agora-real-estate/](https://apis.io/providers/agora-real-estate/).
 
